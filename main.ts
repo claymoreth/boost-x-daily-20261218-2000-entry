@@ -1,6 +1,8 @@
 // Entry runner for boost-x-daily-20261218-2000.
 // The house reads POSTS.json from this repository and the posts from X;
 // this program only proves the list is well formed and hands a copy over.
+// Output is deterministic: the Set keeps first-seen insertion order, so the
+// copied POSTS.json and the log lines preserve the order in POSTS.json.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
